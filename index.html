@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hizmet İçin Hizmet — Web Tasarımı, UGC Reklam &amp; 7/24 Asistan</title>
+  <meta name="description" content="Hizmet İçin Hizmet: İşletmeniz için modern web siteleri, UGC reklamlar, 7/24 çalışan akıllı asistan ve sosyal medya yönetimi." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400;1,9..144,500&family=IBM+Plex+Mono:wght@400;500&family=DM+Serif+Display:ital@0;1&family=Space+Grotesk:wght@500;700&family=Syne:wght@600;800&family=Instrument+Serif:ital@0;1&family=Unbounded:wght@500;700&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- Sade Üst Menü -->
+  <header class="site-header">
+    <div class="frame header-inner">
+      <a href="#top" class="wordmark">
+        <span class="wordmark-dot"></span>
+        <span>Hizmet İçin <em>Hizmet</em></span>
+      </a>
+
+      <nav class="header-nav" aria-label="Ana Menü">
+        <a href="#ornekler">Örnek Tarzlar</a>
+        <a href="#hizmetler">Neler Yapıyoruz?</a>
+        <a href="#iletisim">İletişim</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://wa.me/905456594668?text=Merhaba%2C%20Hizmet%20%C4%B0%C3%A7in%20Hizmet%20web%20sitesinden%20ula%C5%9F%C4%B1yorum." target="_blank" rel="noopener noreferrer" class="btn-pill btn-emerald-sm">
+          WhatsApp ↗
+        </a>
+        <button class="menu-trigger" id="menuTrigger" aria-label="Menüyü Aç" aria-expanded="false">Menü</button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#ornekler">Örnek Tarzlar</a>
+      <a href="#hizmetler">Neler Yapıyoruz?</a>
+      <a href="#iletisim">İletişim</a>
+      <a href="https://wa.me/905456594668" target="_blank" rel="noopener noreferrer" class="drawer-wa">WhatsApp: 0545 659 46 68 ↗</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- =================================================
+         01. GÖRSEL ÖNCELİKLİ HERO — 3 ÖRNEK WEB SİTESİ
+         ================================================= -->
+    <section class="hero-showcase" id="ornekler">
+      <div class="frame">
+        <div class="hero-top reveal">
+          <div class="hero-heading-wrap">
+            <span class="mono-kicker">HİZMET İÇİN HİZMET · DİJİTAL STÜDYO</span>
+            <h1>
+              İşletmeniz için <span class="serif-italic">göze çarpan</span><br />
+              web siteleri, reklam ve 7/24 sistemler.
+            </h1>
+          </div>
+          <div class="hero-side-note">
+            <p>
+              Uzun anlatımlar yerine doğrudan ne yapabileceğimizi görün. Aşağıdaki tarzlara benzer
+              web sitelerini ve büyüme sistemlerini markanıza özel kuruyoruz.
+            </p>
+            <div class="hero-quick-links">
+              <a href="#hizmetler" class="btn-pill btn-dark">Tüm Hizmetler ↓</a>
+              <a href="#iletisim" class="btn-pill btn-ghost">İletişime Geç</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kategori Filtresi (Cuberto / Ramotion Tarzı Hızlı Keşif) -->
+        <div class="gallery-filters reveal" role="tablist" aria-label="Örnek Web Sitesi Kategorileri">
+          <button class="g-filter active" data-gfilter="all" role="tab" aria-selected="true">Tümü (6)</button>
+          <button class="g-filter" data-gfilter="kurumsal" role="tab" aria-selected="false">Kurumsal &amp; B2B</button>
+          <button class="g-filter" data-gfilter="marka" role="tab" aria-selected="false">Marka &amp; E-Ticaret</button>
+          <button class="g-filter" data-gfilter="yasam" role="tab" aria-selected="false">Klinik &amp; Yaşam</button>
+        </div>
+
+        <!-- 6 Örnek Web Sitesi Görsel Vitrini -->
+        <div class="showcase-grid" id="showcaseGrid">
+          <article class="showcase-card reveal" data-cat="yasam">
+            <button class="showcase-media" data-lightbox="assets/showcase-clinic.jpg" data-title="Klinik &amp; Sağlık — Ferah Kurumsal Vitrin" aria-label="Klinik web sitesi örneğini büyüt">
+              <img src="assets/showcase-clinic.jpg" alt="Lüks klinik ve sağlık web sitesi tasarım örneği" loading="eager" />
+              <span class="media-badge">Büyüt ⤢</span>
+            </button>
+            <div class="showcase-meta">
+              <div>
+                <span class="mono-tag">01 · KLİNİK &amp; ESTETİK</span>
+                <h3>Ferah, güven veren kurumsal duruş.</h3>
+              </div>
+              <button class="style-pick-btn" data-select-service="Web Sitesi Tasarımı (Klinik / Ferah Tarz)">
+                Bu Tarzı Seç ↗
+              </button>
+            </div>
+          </article>
+
+          <article class="showcase-card reveal" data-cat="marka">
+            <button class="showcase-media" data-lightbox="assets/showcase-ecommerce.jpg" data-title="Marka &amp; E-Ticaret — Dönüşüm Odaklı Mağaza" aria-label="E-ticaret web sitesi örneğini büyüt">
+              <img src="assets/showcase-ecommerce.jpg" alt="Modern e-ticaret ve marka web sitesi tasarım örneği" loading="eager" />
+              <span class="media-badge">Büyüt ⤢</span>
+            </button>
+            <div class="showcase-meta">
+              <div>
+                <span class="mono-tag">02 · MARKA &amp; E-TİCARET</span>
+                <h3>Ürünü öne çıkaran modern vitrin.</h3>
+              </div>
+              <button class="style-pick-btn" data-select-service="Web Sitesi Tasarımı (Marka / E-Ticaret Tarzı)">
+                Bu Tarzı Seç ↗
+              </button>
+            </div>
+          </article>
+
+          <article class="showcase-card reveal" data-cat="kurumsal">
+            <button class="showcase-media" data-lightbox="assets/showcase-corporate.jpg" data-title="Mimari &amp; B2B — Yüksek Otorite Tasarımı" aria-label="Kurumsal web sitesi örneğini büyüt">
+              <img src="assets/showcase-corporate.jpg" alt="Modern kurumsal ve mimari web sitesi tasarım örneği" loading="eager" />
+              <span class="media-badge">Büyüt ⤢</span>
+            </button>
+            <div class="showcase-meta">
+              <div>
+                <span class="mono-tag">03 · KURUMSAL &amp; B2B</span>
+                <h3>İlk 5 saniyede prestij hissettiren yapı.</h3>
+              </div>
+              <button class="style-pick-btn" data-select-service="Web Sitesi Tasarımı (Kurumsal / B2B Tarzı)">
+                Bu Tarzı Seç ↗
+              </button>
+            </div>
+          </article>
+
+          <article class="showcase-card reveal" data-cat="yasam marka">
+            <button class="showcase-media" data-lightbox="assets/showcase-hospitality.jpg" data-title="Restoran &amp; Kafe — Sıcak Gastronomi Vitrini" aria-label="Restoran web sitesi örneğini büyüt">
+              <img src="assets/showcase-hospitality.jpg" alt="Butik restoran ve kafe web sitesi tasarım örneği" loading="lazy" />
+              <span class="media-badge">Büyüt ⤢</span>
+            </button>
+            <div class="showcase-meta">
+              <div>
+                <span class="mono-tag">04 · RESTORAN &amp; GASTRONOMİ</span>
+                <h3>Rezervasyon odaklı sıcak atmosfer.</h3>
+              </div>
+              <button class="style-pick-btn" data-select-service="Web Sitesi Tasarımı (Restoran / Gastronomi Tarzı)">
+                Bu Tarzı Seç ↗
+              </button>
+            </div>
+          </article>
+
+          <article class="showcase-card reveal" data-cat="kurumsal yasam">
+            <button class="showcase-media" data-lightbox="assets/showcase-realestate.jpg" data-title="Emlak &amp; Gayrimenkul — Seçkin Portföy Vitrini" aria-label="Emlak web sitesi örneğini büyüt">
+              <img src="assets/showcase-realestate.jpg" alt="Lüks emlak ve gayrimenkul web sitesi tasarım örneği" loading="lazy" />
+              <span class="media-badge">Büyüt ⤢</span>
+            </button>
+            <div class="showcase-meta">
+              <div>
+                <span class="mono-tag">05 · EMLAK &amp; GAYRİMENKUL</span>
+                <h3>Portföyü değerli gösteren net sunum.</h3>
+              </div>
+              <button class="style-pick-btn" data-select-service="Web Sitesi Tasarımı (Emlak / Portföy Tarzı)">
+                Bu Tarzı Seç ↗
+              </button>
+            </div>
+          </article>
+
+          <article class="showcase-card reveal" data-cat="kurumsal marka">
+            <button class="showcase-media" data-lightbox="assets/showcase-saas.jpg" data-title="Danışmanlık &amp; Teknoloji — Modern Dijital Panel" aria-label="Teknoloji ve danışmanlık web sitesi örneğini büyüt">
+              <img src="assets/showcase-saas.jpg" alt="Modern danışmanlık ve teknoloji web sitesi tasarım örneği" loading="lazy" />
+              <span class="media-badge">Büyüt ⤢</span>
+            </button>
+            <div class="showcase-meta">
+              <div>
+                <span class="mono-tag">06 · DANIŞMANLIK &amp; TEKNOLOJİ</span>
+                <h3>Netlik ve hız odaklı modern arayüz.</h3>
+              </div>
+              <button class="style-pick-btn" data-select-service="Web Sitesi Tasarımı (Danışmanlık / Teknoloji Tarzı)">
+                Bu Tarzı Seç ↗
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <p class="showcase-footnote reveal">
+          İsterseniz bunlara benzer, isterseniz sektörünüze tamamen özel bir tarzda sıfırdan tasarlıyoruz.
+        </p>
+
+        <div class="addon-band reveal">
+          <div class="addon-text">
+            <span class="mono-tag light">SİTENİN ÜSTÜNE EKLİYORUZ</span>
+            <h3>Her siteye <span class="serif-italic">asistan</span> ve otomasyon kurabiliriz.</h3>
+            <p>Web siteniz sadece vitrin kalmasın: mesajları yanıtlayan, randevu alan ve işleri sizin yerinize yürüten sistemler de kuruyoruz.</p>
+            <div class="addon-chips">
+              <span>🤖 7/24 Akıllı Asistan</span>
+              <span>💬 WhatsApp &amp; DM Botu</span>
+              <span>📅 Otomatik Randevu</span>
+              <span>📧 Otomatik E-posta &amp; Teklif</span>
+              <span>📊 CRM Kayıt Otomasyonu</span>
+              <span>⚙️ Özel Otomasyonlar</span>
+            </div>
+            <a href="#iletisim" class="btn-pill btn-gold" data-select-service="Tüm Hizmetler (360° Sistem)">Asistan &amp; Otomasyon Sor ↗</a>
+          </div>
+
+          <!-- Canlı döngülü demo: sohbet + otomasyon akışı -->
+          <div class="demo-stage" aria-label="Asistan ve otomasyon canlı demo">
+            <div class="demo-phone">
+              <div class="demo-phone-top">
+                <span class="dot-live"></span>
+                <span>Asistan · WhatsApp</span>
+                <span class="demo-clock">03:14</span>
+              </div>
+              <div class="demo-chat" id="demoChat"></div>
+            </div>
+
+            <div class="demo-flow" id="demoFlow">
+              <div class="flow-node" data-step="0"><span>💬</span><b>Mesaj geldi</b><small>WhatsApp / DM / Web</small></div>
+              <div class="flow-arrow"><i></i></div>
+              <div class="flow-node" data-step="1"><span>🤖</span><b>Asistan yanıtladı</b><small>4 saniyede</small></div>
+              <div class="flow-arrow"><i></i></div>
+              <div class="flow-node" data-step="2"><span>📅</span><b>Randevu oluştu</b><small>Takvime işlendi</small></div>
+              <div class="flow-arrow"><i></i></div>
+              <div class="flow-node" data-step="3"><span>📊</span><b>CRM + bildirim</b><small>Size anında haber</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================
+         02. GÖRSEL BENTO HİZMETLER VİTRİNİ
+         ================================================= -->
+    <section class="bento-section" id="hizmetler">
+      <div class="frame">
+        <div class="section-bar reveal">
+          <div>
+            <span class="mono-kicker">NELER YAPIYORUZ?</span>
+            <h2>Sadece web sitesi değil — <span class="serif-italic">bütün sistem.</span></h2>
+          </div>
+          <p class="section-sub">
+            Reklamdan ilk mesaja, sosyal medyadan web sitenize kadar her parça birbiriyle uyumlu çalışır.
+          </p>
+        </div>
+
+        <!-- Tipografik özet: her satır farklı yazı karakteriyle -->
+        <ul class="type-list reveal" aria-label="Yaptığımız işler">
+          <li class="t-row t1">
+            <span class="t-num">01</span>
+            <span class="t-name">UGC Reklam</span>
+            <span class="t-desc">Gerçek kullanıcı hissi veren, ilk 3 saniyede durduran dikey videolar.</span>
+          </li>
+          <li class="t-row t2">
+            <span class="t-num">02</span>
+            <span class="t-name">Web Sitesi</span>
+            <span class="t-desc">Markanıza özel, hızlı, mobil uyumlu ve ilk bakışta güven veren tasarım.</span>
+          </li>
+          <li class="t-row t3">
+            <span class="t-num">03</span>
+            <span class="t-name">7/24 Asistan</span>
+            <span class="t-desc">WhatsApp, DM ve web sitesinden gelen her mesajı saniyeler içinde yanıtlar.</span>
+          </li>
+          <li class="t-row t4">
+            <span class="t-num">04</span>
+            <span class="t-name">Otomasyon</span>
+            <span class="t-desc">Randevu, teklif, e-posta ve CRM işlerini sizin yerinize kendisi yürütür.</span>
+          </li>
+          <li class="t-row t5">
+            <span class="t-num">05</span>
+            <span class="t-name">Sosyal Medya</span>
+            <span class="t-desc">Düzenli, estetik ve tutarlı içerik akışıyla profilinizi vitrine çevirir.</span>
+          </li>
+          <li class="t-row t6">
+            <span class="t-num">06</span>
+            <span class="t-name">Reklam Yönetimi</span>
+            <span class="t-desc">Meta ve Google reklamlarında bütçeyi ölçülebilir müşteriye dönüştürür.</span>
+          </li>
+        </ul>
+
+        <!-- Video düzenleyici tarzı iş akışı -->
+        <div class="editor reveal" id="editor" aria-label="İş akışı: fikirden yayına">
+          <div class="editor-top">
+            <div class="editor-dots"><i></i><i></i><i></i></div>
+            <span class="mono-tag light">PROJE · İŞLETMENİZ_01</span>
+            <span class="editor-time" id="editorTime">00:00</span>
+          </div>
+
+          <div class="editor-main">
+            <div class="editor-preview">
+              <div class="preview-screen" id="previewScreen">
+                <span class="preview-step mono-tag light" id="previewStep">ADIM 01</span>
+                <h3 id="previewTitle">Tanışma &amp; Brief</h3>
+                <p id="previewText">20 dakikalık görüşmede işletmenizi, hedefinizi ve beğendiğiniz tarzı netleştiriyoruz.</p>
+              </div>
+              <div class="preview-controls">
+                <button class="play-btn" id="editorPlay" aria-label="Oynat / Durdur">❚❚</button>
+                <span class="mono-tag light">Tıklayarak adımlara geçebilirsiniz</span>
+              </div>
+            </div>
+
+            <div class="editor-timeline">
+              <div class="tl-ruler">
+                <span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7 gün</span>
+              </div>
+              <div class="tl-tracks" id="tlTracks">
+                <div class="tl-playhead" id="tlPlayhead"></div>
+
+                <div class="tl-row">
+                  <span class="tl-label">Strateji</span>
+                  <div class="tl-lane"><button class="tl-clip c1" data-step="0" style="left:0%;width:14%">Brief</button></div>
+                </div>
+                <div class="tl-row">
+                  <span class="tl-label">Video</span>
+                  <div class="tl-lane">
+                    <button class="tl-clip c2" data-step="1" style="left:12%;width:22%">Senaryo &amp; Hook</button>
+                    <button class="tl-clip c2" data-step="2" style="left:36%;width:26%">Çekim &amp; Kurgu</button>
+                  </div>
+                </div>
+                <div class="tl-row">
+                  <span class="tl-label">Web</span>
+                  <div class="tl-lane"><button class="tl-clip c3" data-step="3" style="left:20%;width:42%">Tasarım &amp; Geliştirme</button></div>
+                </div>
+                <div class="tl-row">
+                  <span class="tl-label">Otomasyon</span>
+                  <div class="tl-lane"><button class="tl-clip c4" data-step="4" style="left:46%;width:30%">Asistan &amp; Otomasyon Kurulumu</button></div>
+                </div>
+                <div class="tl-row">
+                  <span class="tl-label">Yayın</span>
+                  <div class="tl-lane"><button class="tl-clip c5" data-step="5" style="left:78%;width:22%">Yayına Al &amp; Ölç</button></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================
+         02.5. 3 ADIMDA HIZLI SÜREÇ (Rezo Zero / Punchcut Taktiği)
+         ================================================= -->
+    <section class="process-strip">
+      <div class="frame">
+        <div class="process-grid reveal">
+          <div class="process-step">
+            <span class="mono-tag">01 · TANIŞMA</span>
+            <h4>20 dk net ihtiyaç analizi</h4>
+            <p>Hedefinizi ve beğendiğiniz tarzı belirleyip aynı gün yol haritasını çıkarıyoruz.</p>
+          </div>
+          <div class="process-step">
+            <span class="mono-tag">02 · KURULUM</span>
+            <h4>5–7 günde ilk canlı önizleme</h4>
+            <p>Web siteniz, reklam kurgunuz veya 7/24 asistanınız hızla canlıya hazırlanır.</p>
+          </div>
+          <div class="process-step">
+            <span class="mono-tag">03 · BÜYÜME</span>
+            <h4>Yayına alma &amp; sürekli destek</h4>
+            <p>Sistem yayına alındıktan sonra da ölçüm, iyileştirme ve teknik destekle yanınızdayız.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================
+         03. SAKİN, NET İLETİŞİM BÖLÜMÜ
+         ================================================= -->
+    <section class="contact-section" id="iletisim">
+      <div class="frame">
+        <div class="contact-panel reveal">
+          <div class="contact-left">
+            <span class="mono-kicker light-gold">TANIŞALIM</span>
+            <h2>Beğendiğiniz tarzı <span class="serif-italic">işletmenize</span> uyarlayalım.</h2>
+            <p>
+              Baskı yok, uzun formlar yok. Aklınızdaki ihtiyacı kısaca yazın veya doğrudan
+              WhatsApp’tan ulaşın — aynı gün içinde konuşalım.
+            </p>
+
+            <div class="contact-channels">
+              <a href="https://wa.me/905456594668" target="_blank" rel="noopener noreferrer" class="channel-item">
+                <span class="mono-tag light">WHATSAPP / TELEFON</span>
+                <strong>0545 659 46 68 ↗</strong>
+              </a>
+              <a href="mailto:arslantahayusuf@gmail.com" class="channel-item">
+                <span class="mono-tag light">E-POSTA</span>
+                <strong>arslantahayusuf@gmail.com ↗</strong>
+              </a>
+            </div>
+          </div>
+
+          <form class="minimal-form" id="contactForm">
+            <div class="field-row">
+              <div class="field">
+                <label for="name">Adınız</label>
+                <input type="text" id="name" name="name" placeholder="Adınız Soyadınız" required />
+              </div>
+              <div class="field">
+                <label for="company">İşletme / Sektör</label>
+                <input type="text" id="company" name="company" placeholder="Örn: Klinik, E-ticaret..." />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="service">İlgilendiğiniz Konu</label>
+              <select id="service" name="service">
+                <option value="Web Sitesi Tasarımı">Web Sitesi Tasarımı</option>
+                <option value="Web Sitesi Tasarımı (Klinik / Ferah Tarz)">Web Sitesi Tasarımı (Klinik / Ferah Tarz)</option>
+                <option value="Web Sitesi Tasarımı (Marka / E-Ticaret Tarzı)">Web Sitesi Tasarımı (Marka / E-Ticaret Tarzı)</option>
+                <option value="Web Sitesi Tasarımı (Kurumsal / B2B Tarzı)">Web Sitesi Tasarımı (Kurumsal / B2B Tarzı)</option>
+                <option value="Web Sitesi Tasarımı (Restoran / Gastronomi Tarzı)">Web Sitesi Tasarımı (Restoran / Gastronomi Tarzı)</option>
+                <option value="Web Sitesi Tasarımı (Emlak / Portföy Tarzı)">Web Sitesi Tasarımı (Emlak / Portföy Tarzı)</option>
+                <option value="Web Sitesi Tasarımı (Danışmanlık / Teknoloji Tarzı)">Web Sitesi Tasarımı (Danışmanlık / Teknoloji Tarzı)</option>
+                <option value="UGC Reklam Prodüksiyonu">UGC Reklam Prodüksiyonu</option>
+                <option value="7/24 Çalışan Akıllı Asistan">7/24 Çalışan Akıllı Asistan</option>
+                <option value="Sosyal Medya Yönetimi">Sosyal Medya Yönetimi</option>
+                <option value="Tüm Hizmetler (360° Sistem)">Tüm Hizmetler (360° Sistem)</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="message">Kısa Notunuz</label>
+              <textarea id="message" name="message" rows="2" placeholder="Aklınızdaki projeden kısaca bahsedebilirsiniz..."></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">WhatsApp’tan Hızlıca İlet ↗</button>
+            <div class="form-feedback" id="formStatus" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="frame footer-inner">
+      <a href="#top" class="wordmark">
+        <span class="wordmark-dot"></span>
+        <span>Hizmet İçin <em>Hizmet</em></span>
+      </a>
+      <div class="footer-meta">
+        <a href="mailto:arslantahayusuf@gmail.com">arslantahayusuf@gmail.com</a>
+        <span>·</span>
+        <a href="tel:+905456594668">0545 659 46 68</a>
+      </div>
+      <span class="mono-kicker">© 2026 HİZMET İÇİN HİZMET</span>
+    </div>
+  </footer>
+
+  <!-- Örnek Web Sitesi Büyütme Penceresi (Lightbox) -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="lightbox-card">
+      <div class="lightbox-head">
+        <span id="lightboxTitle">Örnek Tasarım</span>
+        <button class="lightbox-close" id="lightboxClose" aria-label="Kapat">✕</button>
+      </div>
+      <div class="lightbox-img-wrap">
+        <img id="lightboxImg" src="" alt="" />
+      </div>
+      <div class="lightbox-foot">
+        <span class="lightbox-note">Bu tarzı markanızın renkleri ve içerikleriyle sıfırdan uyarlayabiliriz.</span>
+        <button class="btn-pill btn-emerald-sm" id="lightboxPickBtn">Bu Tarzda İstiyorum ↗</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
